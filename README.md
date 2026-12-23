@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/ouwenshen8-lab/elevator-excuse-one-line/reward.svg)](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
 
 A one-line entry for the free make.fun competition
-[The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83).
+[The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors](https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)
+([bounty page](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83)).
 
 ## The entry
 

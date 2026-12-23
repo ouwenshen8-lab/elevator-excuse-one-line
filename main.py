@@ -20,6 +20,10 @@ def main() -> None:
     assert 1 <= len(ENTRY) <= 160, len(ENTRY)
     assert "\n" not in ENTRY and ENTRY == ENTRY.strip()
     assert not (ENTRY.startswith('"') and ENTRY.endswith('"'))
+    # The brief asks for the elevator speaking in the first person about
+    # its own grudge, so pin those two facts down as well.
+    assert ENTRY.startswith("I stopped between ")
+    assert "my Close Door button" in ENTRY
     output = Path(os.environ.get("OUTPUT_PATH", "/output/entry.txt"))
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(ENTRY, encoding="utf-8")
